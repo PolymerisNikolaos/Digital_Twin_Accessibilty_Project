@@ -1,3 +1,4 @@
+# --- Unity generated ---
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -5,6 +6,20 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/AssetStoreTools*
+*.apk
+*.aab
+*.unitypackage.tmp
+crashlytics-build.properties
+
+# --- IDE ---
+.vs/
+.vscode/
+.idea/
 *.csproj
 *.unityproj
 *.sln
@@ -19,3 +34,17 @@
 *.mdb
 *.opendb
 *.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# --- Other version control (we use git only) ---
+.plastic/
+ignore.conf
+
+# --- Blender backups / OS junk ---
+*.blend1
+*.blend2
+.DS_Store
+Thumbs.db
+desktop.ini
