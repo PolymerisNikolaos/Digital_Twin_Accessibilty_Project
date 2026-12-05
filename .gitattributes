@@ -19,3 +19,6 @@
 *.wav          filter=lfs diff=lfs merge=lfs -text
 *.mp4          filter=lfs diff=lfs merge=lfs -text
 *.unitypackage filter=lfs diff=lfs merge=lfs -text
+
+# Blender model files are small (~2 MB each): keep them in plain git
+Blender/**/*.blend -filter -diff -merge -text
